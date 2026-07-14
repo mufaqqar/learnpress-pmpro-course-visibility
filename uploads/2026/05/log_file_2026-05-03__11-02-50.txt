@@ -1,0 +1,108 @@
+
+---Downloaded files---
+The import files for: Medixi Demo were successfully downloaded!
+Initial max execution time = 300
+Files info:
+Site URL = http://localhost/dev
+Data file = D:\wamp64\www\dev/wp-content/themes/medixi/inc/demo-data/medixi-demo.xml
+Widget file = D:\wamp64\www\dev/wp-content/themes/medixi/inc/demo-data/medixi-widgets-demo.json
+Customizer file = not defined!
+Redux files:
+medixi_opt -> D:\wamp64\www\dev/wp-content/themes/medixi/inc/demo-data/redux_options_demo.json 
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+

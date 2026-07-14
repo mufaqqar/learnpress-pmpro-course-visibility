@@ -1,0 +1,131 @@
+
+---Downloaded files---
+The import files for: Modern Demo were successfully downloaded!
+Initial max execution time = 300
+Files info:
+Site URL = http://localhost/dev
+Data file = D:\wamp64\www\dev/wp-content/uploads/2026/01/demo-content-import-file_2026-01-16__12-32-21.xml
+Widget file = D:\wamp64\www\dev/wp-content/uploads/2026/01/demo-widgets-import-file_2026-01-16__12-32-21.json
+Customizer file = not defined!
+Redux files:
+taqwa_options -> D:\wamp64\www\dev/wp-content/uploads/2026/01/demo-redux-import-file_0-2026-01-16__12-32-21.json 
+
+
+------
+New AJAX call!
+[WARNING] Failed to import product_cat Clothing
+[WARNING] Failed to import product_cat Decor
+[WARNING] Failed to import product_visibility exclude-from-catalog
+[WARNING] Failed to import product_visibility exclude-from-search
+[WARNING] Failed to import product_type external
+[WARNING] Failed to import product_visibility featured
+[WARNING] Failed to import product_type grouped
+[WARNING] Failed to import product_cat Hoodies
+[WARNING] Failed to import product_cat Music
+[WARNING] Failed to import product_visibility outofstock
+[WARNING] Failed to import product_visibility rated-1
+[WARNING] Failed to import product_visibility rated-2
+[WARNING] Failed to import product_visibility rated-3
+[WARNING] Failed to import product_visibility rated-4
+[WARNING] Failed to import product_visibility rated-5
+[WARNING] Failed to import product_type simple
+[WARNING] Failed to import product_cat Tshirts
+[WARNING] Failed to import product_cat Uncategorized
+[WARNING] Failed to import product_type variable
+[WARNING] Failed to import product_cat Accessories
+
+
+------
+New AJAX call!
+[WARNING] Failed to import product_cat Clothing
+[WARNING] Failed to import product_cat Decor
+[WARNING] Failed to import product_visibility exclude-from-catalog
+[WARNING] Failed to import product_visibility exclude-from-search
+[WARNING] Failed to import product_type external
+[WARNING] Failed to import product_visibility featured
+[WARNING] Failed to import product_type grouped
+[WARNING] Failed to import product_cat Hoodies
+[WARNING] Failed to import product_cat Music
+[WARNING] Failed to import product_visibility outofstock
+[WARNING] Failed to import product_visibility rated-1
+[WARNING] Failed to import product_visibility rated-2
+[WARNING] Failed to import product_visibility rated-3
+[WARNING] Failed to import product_visibility rated-4
+[WARNING] Failed to import product_visibility rated-5
+[WARNING] Failed to import product_type simple
+[WARNING] Failed to import product_cat Tshirts
+[WARNING] Failed to import product_cat Uncategorized
+[WARNING] Failed to import product_type variable
+[WARNING] Failed to import product_cat Accessories
+
+
+------
+New AJAX call!
+[WARNING] Failed to import product_cat Clothing
+[WARNING] Failed to import product_cat Decor
+[WARNING] Failed to import product_visibility exclude-from-catalog
+[WARNING] Failed to import product_visibility exclude-from-search
+[WARNING] Failed to import product_type external
+[WARNING] Failed to import product_visibility featured
+[WARNING] Failed to import product_type grouped
+[WARNING] Failed to import product_cat Hoodies
+[WARNING] Failed to import product_cat Music
+[WARNING] Failed to import product_visibility outofstock
+[WARNING] Failed to import product_visibility rated-1
+[WARNING] Failed to import product_visibility rated-2
+[WARNING] Failed to import product_visibility rated-3
+[WARNING] Failed to import product_visibility rated-4
+[WARNING] Failed to import product_visibility rated-5
+[WARNING] Failed to import product_type simple
+[WARNING] Failed to import product_cat Tshirts
+[WARNING] Failed to import product_cat Uncategorized
+[WARNING] Failed to import product_type variable
+[WARNING] Failed to import product_cat Accessories
+
+
+---Importing widgets---
+Footer : 
+
+*About Info - About Us - Imported
+*Show Latest - Latest Blogs - Imported
+ *Contact Info : Contact Us  - Contact Info - Imported
+Text - Subscribe Newsletter - Imported
+
+Default Pages Sidebar : 
+
+Search - No Title - Imported
+*About Info - About Us - Imported
+*Show Latest - Recent Posts - Imported
+*Quick Links Widget - Quick Links - Imported
+*Show Causes - Latest Campaigns - Imported
+
+Footer Style 4 - Space 1 : 
+
+*NewsLetter Widget  - Muslim Council of Islamic - Imported
+
+Footer Style 4 - Space 2 : 
+
+Navigation Menu - No Title - Imported
+
+Footer Style 4 - Space 3 : 
+
+Navigation Menu - No Title - Imported
+
+Footer Style 4 - Space 4 : 
+
+ *Contact Info : Contact Us  - No Title - Imported
+
+islamic-teachings : Sidebar does not exist in theme (moving widget to Inactive)
+
+Search - Search - Imported to Inactive
+*Categories Custom - Categories - Imported to Inactive
+*Show Causes - Latest Campaigns - Imported to Inactive
+* Show Recent Posts - Recent Posts - Imported to Inactive
+
+
+
+---Importing Redux settings---
+Redux settings import for: taqwa_options finished successfully!
+
+---ocdi/after_import---
+
