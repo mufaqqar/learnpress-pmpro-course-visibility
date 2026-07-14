@@ -4,6 +4,8 @@
  * Description: Hide membership-only courses from non-members in LearnPress listings. Show "Subscribe" button on single course pages instead of enroll.
  * Version:     1.0.0
  * Requires:    learnpress, paid-memberships-pro, learnpress-paid-membership-pro
+ * author : Mufaqar
+ * author-url: http://mufaqar.com
  */
 
 defined( 'ABSPATH' ) || exit;
